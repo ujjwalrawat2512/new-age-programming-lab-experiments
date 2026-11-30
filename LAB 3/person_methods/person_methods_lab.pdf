@@ -1,0 +1,249 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 10 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 11 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 12 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 13 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+10 0 obj
+<< /Length 5504 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 4                                      01 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Person struct with associated methods) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (person.go  |  Part 1 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 648 Td (package main) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 638.3 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 628.5999999999999 Td (import \() Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 618.8999999999999 Td (	"bufio") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 609.1999999999998 Td (	"errors") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 599.4999999999998 Td (	"fmt") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 589.7999999999997 Td (	"io") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 580.0999999999997 Td (	"math") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 570.3999999999996 Td (	"strconv") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 560.6999999999996 Td (	"strings") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 550.9999999999995 Td (\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 541.2999999999995 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 531.5999999999995 Td (// Person stores a person's name, age, job, and salary.) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 521.8999999999994 Td (type Person struct {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 512.1999999999994 Td (	Name   string) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 502.4999999999994 Td (	Age    int) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 492.7999999999994 Td (	Job    string) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 483.0999999999994 Td (	Salary float64) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 473.3999999999994 Td (}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 463.6999999999994 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 453.99999999999943 Td (// ReadFrom reads and validates the person's fields from input.) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 444.29999999999944 Td (func \(p *Person\) ReadFrom\(input *bufio.Reader, output io.Writer\) error {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 434.59999999999945 Td (	name, err := readLine\(input, output, "Name"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 424.89999999999947 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 415.1999999999995 Td (		return fmt.Errorf\("read name: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 405.4999999999995 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 395.7999999999995 Td (	if name == "" {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 386.0999999999995 Td (		return errors.New\("name cannot be empty"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 376.3999999999995 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 366.69999999999953 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 356.99999999999955 Td (	ageText, err := readLine\(input, output, "Age"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 347.29999999999956 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 337.59999999999957 Td (		return fmt.Errorf\("read age: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 327.8999999999996 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 318.1999999999996 Td (	age, err := strconv.Atoi\(ageText\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 308.4999999999996 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 298.7999999999996 Td (		return fmt.Errorf\("age must be an integer: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 289.0999999999996 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 279.39999999999964 Td (	if age < 0 {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 269.69999999999965 Td (		return errors.New\("age cannot be negative"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 259.99999999999966 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 250.29999999999967 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 240.59999999999968 Td (	job, err := readLine\(input, output, "Job"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 230.8999999999997 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 221.1999999999997 Td (		return fmt.Errorf\("read job: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 211.49999999999972 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 201.79999999999973 Td (	if job == "" {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 192.09999999999974 Td (		return errors.New\("job cannot be empty"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 182.39999999999975 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 172.69999999999976 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 162.99999999999977 Td (	salaryText, err := readLine\(input, output, "Salary"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 153.29999999999978 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 143.5999999999998 Td (		return fmt.Errorf\("read salary: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 133.8999999999998 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 124.1999999999998 Td (	salary, err := strconv.ParseFloat\(salaryText, 64\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 114.4999999999998 Td (	if err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 104.7999999999998 Td (		return fmt.Errorf\("salary must be a number: %w", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 95.0999999999998 Td (	}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (ReadFrom populates the struct; PrintDetails formats its fields.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 3500 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 4                                      02 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Person struct with associated methods) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (person.go  |  Part 2 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 648 Td (	if math.IsNaN\(salary\) || math.IsInf\(salary, 0\) || salary < 0 {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 638.3 Td (		return errors.New\("salary must be a finite, non-negative number"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 628.5999999999999 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 618.8999999999999 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 609.1999999999998 Td (	*p = Person{) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 599.4999999999998 Td (		Name:   name,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 589.7999999999997 Td (		Age:    age,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 580.0999999999997 Td (		Job:    job,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 570.3999999999996 Td (		Salary: salary,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 560.6999999999996 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 550.9999999999995 Td (	return nil) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 541.2999999999995 Td (}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 531.5999999999995 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 521.8999999999994 Td (// PrintDetails writes the person's fields in a formatted line.) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 512.1999999999994 Td (func \(p Person\) PrintDetails\(output io.Writer\) error {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 502.4999999999994 Td (	_, err := fmt.Fprintf\(output, "Name=%s, Age=%d, Job=%s, Salary=$%.2f\\n", p.Name, p.Age, p.Job, p.Salary\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 492.7999999999994 Td (	return err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 483.0999999999994 Td (}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 473.3999999999994 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 463.6999999999994 Td (func readLine\(input *bufio.Reader, output io.Writer, label string\) \(string, error\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 453.99999999999943 Td (	if _, err := fmt.Fprintf\(output, "%s: ", label\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 444.29999999999944 Td (		return "", err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 434.59999999999945 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 424.89999999999947 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 415.1999999999995 Td (	line, err := input.ReadString\('\\n'\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 405.4999999999995 Td (	if err != nil && !errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 395.7999999999995 Td (		return "", err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 386.0999999999995 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 376.3999999999995 Td (	if errors.Is\(err, io.EOF\) && line == "" {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 366.69999999999953 Td (		return "", io.EOF) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 356.99999999999955 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 347.29999999999956 Td (	return strings.TrimSpace\(line\), nil) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 337.59999999999957 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (ReadFrom populates the struct; PrintDetails formats its fields.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 4099 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 4                                      03 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Person struct with associated methods) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (main.go  |  Part 1 of 1) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 648 Td (package main) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 638.3 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 628.5999999999999 Td (import \() Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 618.8999999999999 Td (	"bufio") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 609.1999999999998 Td (	"fmt") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 599.4999999999998 Td (	"io") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 589.7999999999997 Td (	"os") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 580.0999999999997 Td (\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 570.3999999999996 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 560.6999999999996 Td (func run\(input io.Reader, output io.Writer\) error {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 550.9999999999995 Td (	reader := bufio.NewReader\(input\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 541.2999999999995 Td (	people := make\([]Person, 2\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 531.5999999999995 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 521.8999999999994 Td (	for i := range people {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 512.1999999999994 Td (		if _, err := fmt.Fprintf\(output, "\\nEnter details for Person %d:\\n", i+1\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 502.4999999999994 Td (			return err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 492.7999999999994 Td (		}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 483.0999999999994 Td (		if err := people[i].ReadFrom\(reader, output\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 473.3999999999994 Td (			return fmt.Errorf\("person %d: %w", i+1, err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 463.6999999999994 Td (		}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 453.99999999999943 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 444.29999999999944 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 434.59999999999945 Td (	if _, err := fmt.Fprintln\(output, "\\n--- Person details ---"\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 424.89999999999947 Td (		return err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 415.1999999999995 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 405.4999999999995 Td (	for i, person := range people {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 395.7999999999995 Td (		if _, err := fmt.Fprintf\(output, "Person %d: ", i+1\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 386.0999999999995 Td (			return err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 376.3999999999995 Td (		}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 366.69999999999953 Td (		if err := person.PrintDetails\(output\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 356.99999999999955 Td (			return err) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 347.29999999999956 Td (		}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 337.59999999999957 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 327.8999999999996 Td (	return nil) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 318.1999999999996 Td (}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 308.4999999999996 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 298.7999999999996 Td (func main\(\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 289.0999999999996 Td (	if err := run\(os.Stdin, os.Stdout\); err != nil {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 279.39999999999964 Td (		fmt.Fprintf\(os.Stderr, "Person input failed: %v\\n", err\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 269.69999999999965 Td (		os.Exit\(1\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 259.99999999999966 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 250.29999999999967 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (ReadFrom populates the struct; PrintDetails formats its fields.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Length 1929 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 4                                      04 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Expected input and output) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Two Person values are read, then printed using the value-receiver method.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN INSIDE LAB 3\\person_methods) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go run main.go person.go) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 615 Td (SAMPLE INPUTS \(IN PROMPT ORDER\)) Tj ET
+q 0.08 0.15 0.27 rg 42 468 528 132 re f Q
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 580 Td (Alice) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 566 Td (30) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 552 Td (Engineer) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 538 Td (85000.50) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 524 Td (Bob) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 510 Td (25) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 496 Td (Designer) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 482 Td (62000) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 445 Td (EXPECTED OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 318 528 111 re f Q
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 55 405 Td (--- Person details ---) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 55 383 Td (Person 1: Name=Alice, Age=30, Job=Engineer, Salary=$85000.50) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 55 361 Td (Person 2: Name=Bob, Age=25, Job=Designer, Salary=$62000.00) Tj ET
+BT /F2 10 Tf 0.08 0.15 0.27 rg 42 278 Td (Execution note) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 258 Td (This is expected output, not a captured run. Local application control blocked) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 243 Td (launching Go-generated executables in this workspace.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Source files and focused tests are in LAB 3\\person_methods.) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000280 00000 n 
+0000000427 00000 n 
+0000000574 00000 n 
+0000000721 00000 n 
+0000000791 00000 n 
+0000000866 00000 n 
+0000000934 00000 n 
+0000006490 00000 n 
+0000010042 00000 n 
+0000014193 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+16174
+%%EOF

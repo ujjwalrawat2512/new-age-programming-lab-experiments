@@ -1,0 +1,266 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 10 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 11 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 12 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 13 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+10 0 obj
+<< /Length 5990 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 1   /   EXPERIMENT 1                                      01 / 04) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Interactive Go calculator) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  main.go  |  Part 1 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (GO SOURCE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 650 Td (package main) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 640.3 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 630.5999999999999 Td (import \() Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 620.8999999999999 Td (	"bufio") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 611.1999999999998 Td (	"errors") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 601.4999999999998 Td (	"fmt") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 591.7999999999997 Td (	"io") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 582.0999999999997 Td (	"math") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 572.3999999999996 Td (	"os") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 562.6999999999996 Td (	"strconv") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 552.9999999999995 Td (	"strings") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 543.2999999999995 Td (\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 533.5999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 523.8999999999994 Td (const \() Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 514.1999999999994 Td (	minIntegerInput int64 = -1_000_000) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 504.4999999999994 Td (	maxIntegerInput int64 = 1_000_000) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 494.7999999999994 Td (	minFloatInput         = -1_000_000.0) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 485.0999999999994 Td (	maxFloatInput         = 1_000_000.0) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 475.3999999999994 Td (\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 465.6999999999994 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 455.99999999999943 Td (func readInteger\(reader *bufio.Reader, output io.Writer, label string\) \(int64, error\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 446.29999999999944 Td (	for {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 436.59999999999945 Td (		fmt.Fprintf\(output, "Enter %s \(%d to %d\): ", label, minIntegerInput, maxIntegerInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 426.89999999999947 Td (		input, err := reader.ReadString\('\\n'\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 417.1999999999995 Td (		if err != nil && !errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 407.4999999999995 Td (			return 0, fmt.Errorf\("read %s: %w", label, err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 397.7999999999995 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 388.0999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 378.3999999999995 Td (		input = strings.TrimSpace\(input\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 368.69999999999953 Td (		if input == "" && errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 358.99999999999955 Td (			return 0, io.EOF) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 349.29999999999956 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 339.59999999999957 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 329.8999999999996 Td (		value, parseErr := strconv.ParseInt\(input, 10, 64\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 320.1999999999996 Td (		if parseErr != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 310.4999999999996 Td (			if isParseRangeError\(parseErr\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 300.7999999999996 Td (				fmt.Fprintf\(output, "Out of range. Enter a value from %d to %d.\\n", minIntegerInput, maxIntegerInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 291.0999999999996 Td (				continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 281.39999999999964 Td (			}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 271.69999999999965 Td (			fmt.Fprintln\(output, "Invalid integer. Enter a whole number."\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 261.99999999999966 Td (			continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 252.29999999999967 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 242.59999999999968 Td (		if value < minIntegerInput || value > maxIntegerInput {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 232.8999999999997 Td (			fmt.Fprintf\(output, "Out of range. Enter a value from %d to %d.\\n", minIntegerInput, maxIntegerInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 223.1999999999997 Td (			continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 213.49999999999972 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 203.79999999999973 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 194.09999999999974 Td (		return value, nil) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 184.39999999999975 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 174.69999999999976 Td (}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 164.99999999999977 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 155.29999999999978 Td (func readFloat\(reader *bufio.Reader, output io.Writer, label string\) \(float64, error\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 145.5999999999998 Td (	for {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 135.8999999999998 Td (		fmt.Fprintf\(output, "Enter %s \(%.0f to %.0f\): ", label, minFloatInput, maxFloatInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 126.1999999999998 Td (		input, err := reader.ReadString\('\\n'\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 116.4999999999998 Td (		if err != nil && !errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 106.7999999999998 Td (			return 0, fmt.Errorf\("read %s: %w", label, err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 97.0999999999998 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 87.39999999999979 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 77.69999999999979 Td (		input = strings.TrimSpace\(input\)) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Input limits: -1,000,000 to 1,000,000 for integer and finite float values.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 6639 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 1   /   EXPERIMENT 1                                      02 / 04) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Interactive Go calculator) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  main.go  |  Part 2 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (GO SOURCE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 650 Td (		if input == "" && errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 640.3 Td (			return 0, io.EOF) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 630.5999999999999 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 620.8999999999999 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 611.1999999999998 Td (		value, parseErr := strconv.ParseFloat\(input, 64\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 601.4999999999998 Td (		if parseErr != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 591.7999999999997 Td (			if isParseRangeError\(parseErr\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 582.0999999999997 Td (				fmt.Fprintf\(output, "Out of range. Enter a value from %.0f to %.0f.\\n", minFloatInput, maxFloatInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 572.3999999999996 Td (				continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 562.6999999999996 Td (			}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 552.9999999999995 Td (			fmt.Fprintln\(output, "Invalid number. Enter a finite floating-point value."\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 543.2999999999995 Td (			continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 533.5999999999995 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 523.8999999999994 Td (		if math.IsNaN\(value\) || math.IsInf\(value, 0\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 514.1999999999994 Td (			fmt.Fprintln\(output, "Invalid number. Enter a finite floating-point value."\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 504.4999999999994 Td (			continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 494.7999999999994 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 485.0999999999994 Td (		if value < minFloatInput || value > maxFloatInput {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 475.3999999999994 Td (			fmt.Fprintf\(output, "Out of range. Enter a value from %.0f to %.0f.\\n", minFloatInput, maxFloatInput\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 465.6999999999994 Td (			continue) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 455.99999999999943 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 446.29999999999944 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 436.59999999999945 Td (		return value, nil) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 426.89999999999947 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 417.1999999999995 Td (}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 407.4999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 397.7999999999995 Td (func isParseRangeError\(err error\) bool {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 388.0999999999995 Td (	var numberError *strconv.NumError) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 378.3999999999995 Td (	return errors.As\(err, &numberError\) && errors.Is\(numberError.Err, strconv.ErrRange\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 368.69999999999953 Td (}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 358.99999999999955 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 349.29999999999956 Td (func run\(input io.Reader, output io.Writer\) error {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 339.59999999999957 Td (	reader := bufio.NewReader\(input\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 329.8999999999996 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 320.1999999999996 Td (	firstInteger, err := readInteger\(reader, output, "the first integer"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 310.4999999999996 Td (	if err != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 300.7999999999996 Td (		return fmt.Errorf\("read the first integer: %w", err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 291.0999999999996 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 281.39999999999964 Td (	secondInteger, err := readInteger\(reader, output, "the second integer"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 271.69999999999965 Td (	if err != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 261.99999999999966 Td (		return fmt.Errorf\("read the second integer: %w", err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 252.29999999999967 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 242.59999999999968 Td (	firstFloat, err := readFloat\(reader, output, "the first floating-point number"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 232.8999999999997 Td (	if err != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 223.1999999999997 Td (		return fmt.Errorf\("read the first floating-point number: %w", err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 213.49999999999972 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 203.79999999999973 Td (	secondFloat, err := readFloat\(reader, output, "the second floating-point number"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 194.09999999999974 Td (	if err != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 184.39999999999975 Td (		return fmt.Errorf\("read the second floating-point number: %w", err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 174.69999999999976 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 164.99999999999977 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 155.29999999999978 Td (	fmt.Fprintf\(output, "\\nInteger inputs: %d and %d\\n", firstInteger, secondInteger\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 145.5999999999998 Td (	fmt.Fprintln\(output, "Integer results:"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 135.8999999999998 Td (	fmt.Fprintf\(output, "  Addition:       %d\\n", firstInteger+secondInteger\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 126.1999999999998 Td (	fmt.Fprintf\(output, "  Subtraction:    %d\\n", firstInteger-secondInteger\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 116.4999999999998 Td (	fmt.Fprintf\(output, "  Multiplication: %d\\n", firstInteger*secondInteger\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 106.7999999999998 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 97.0999999999998 Td (	fmt.Fprintf\(output, "\\nFloating-point inputs: %g and %g\\n", firstFloat, secondFloat\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 87.39999999999979 Td (	fmt.Fprintln\(output, "Floating-point results:"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 77.69999999999979 Td (	fmt.Fprintf\(output, "  Addition:       %g\\n", firstFloat+secondFloat\)) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Input limits: -1,000,000 to 1,000,000 for integer and finite float values.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 1981 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 1   /   EXPERIMENT 1                                      03 / 04) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Interactive Go calculator) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  main.go  |  Part 3 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (GO SOURCE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 650 Td (	fmt.Fprintf\(output, "  Subtraction:    %g\\n", firstFloat-secondFloat\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 640.3 Td (	fmt.Fprintf\(output, "  Multiplication: %g\\n", firstFloat*secondFloat\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 630.5999999999999 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 620.8999999999999 Td (	return nil) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 611.1999999999998 Td (}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 601.4999999999998 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 591.7999999999997 Td (func main\(\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 582.0999999999997 Td (	if err := run\(os.Stdin, os.Stdout\); err != nil {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 572.3999999999996 Td (		if errors.Is\(err, io.EOF\) {) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 562.6999999999996 Td (			fmt.Fprintln\(os.Stdout, "\\nInput ended before all four values were entered."\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 552.9999999999995 Td (			return) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 543.2999999999995 Td (		}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 533.5999999999995 Td (		fmt.Fprintf\(os.Stderr, "Calculator error: %v\\n", err\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 523.8999999999994 Td (		os.Exit\(1\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 514.1999999999994 Td (	}) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 504.4999999999994 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Input limits: -1,000,000 to 1,000,000 for integer and finite float values.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Length 3132 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 1   /   EXPERIMENT 1                                      04 / 04) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Run command + expected results) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Input is validated in loops; invalid and out-of-range entries are rejected and retried.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN FROM LAB 1\\interactive_calculator) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go run main.go) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 615 Td (SAMPLE INPUTS \(IN ORDER\)) Tj ET
+q 0.08 0.15 0.27 rg 42 472 528 128 re f Q
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 584 Td (abc  \(invalid integer\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 572.5 Td (1000001  \(integer out of range\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 561 Td (10  \(first integer\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 549.5 Td (4  \(second integer\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 538 Td (NaN  \(not finite\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 526.5 Td (+Inf  \(not finite\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 515 Td (1e309  \(float parse overflow\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 503.5 Td (1000000.1  \(float out of range\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 492 Td (2.5  \(first floating-point number\)) Tj ET
+BT /F3 8 Tf 0.91 0.94 0.98 rg 55 480.5 Td (0.5  \(second floating-point number\)) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 453 Td (VALIDATION FEEDBACK) Tj ET
+q 0.94 0.96 0.98 rg 42 324 528 116 re f Q
+BT /F1 8.5 Tf 0.08 0.15 0.27 rg 55 418 Td (abc -> Invalid integer; try again.) Tj ET
+BT /F1 8.5 Tf 0.08 0.15 0.27 rg 55 398 Td (1000001 and 1e309 -> Out of range; try again.) Tj ET
+BT /F1 8.5 Tf 0.08 0.15 0.27 rg 55 378 Td (NaN and +Inf -> Invalid finite-number input; try again.) Tj ET
+BT /F1 8.5 Tf 0.08 0.15 0.27 rg 55 358 Td (1000000.1 -> Out of range; try again.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 301 Td (EXPECTED CALCULATOR OUTPUT \(AFTER VALID INPUTS\)) Tj ET
+q 0.08 0.15 0.27 rg 42 103 528 181 re f Q
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 264 Td (Integer inputs: 10 and 4) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 250 Td (Integer results:) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 236 Td (  Addition:       14) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 222 Td (  Subtraction:    6) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 208 Td (  Multiplication: 40) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 194 Td () Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 180 Td (Floating-point inputs: 2.5 and 0.5) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 166 Td (Floating-point results:) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 152 Td (  Addition:       3) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 138 Td (  Subtraction:    2) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 124 Td (  Multiplication: 1.25) Tj ET
+BT /F1 7.5 Tf 0.36 0.41 0.48 rg 42 78 Td (Expected output is based on the source; local application-control policy blocked running generated Go binaries.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Source and focused tests are in LAB 1\\interactive_calculator.) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000280 00000 n 
+0000000427 00000 n 
+0000000574 00000 n 
+0000000721 00000 n 
+0000000791 00000 n 
+0000000866 00000 n 
+0000000934 00000 n 
+0000006976 00000 n 
+0000013667 00000 n 
+0000015700 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+18884
+%%EOF

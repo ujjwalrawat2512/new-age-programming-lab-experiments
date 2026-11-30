@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+8 0 obj
+<< /Length 4029 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 14                                      01 / 02) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (OOP: shapes and polymorphism) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Virtual Area method with Circle and Rectangle overrides  |  Source 1 of 1) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 646 Td (ShapePolymorphism.fsproj) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 636.4 Td (<Project Sdk="Microsoft.NET.Sdk">) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 626.8 Td (  <PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td (    <OutputType>Exe</OutputType>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td (    <TargetFramework>net11.0</TargetFramework>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 597.9999999999999 Td (  </PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td (  <ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td (    <Compile Include="Program.fs" />) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td (  </ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td (</Project>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 549.9999999999998 Td () Tj ET
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 540.3999999999997 Td (Program.fs) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 530.7999999999997 Td (open System) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 521.1999999999997 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 511.5999999999997 Td ([<AbstractClass>]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 501.99999999999966 Td (type Shape\(\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 492.39999999999964 Td (    abstract member Area: unit -> float) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 482.7999999999996 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 473.1999999999996 Td (type Circle\(radius: float\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 463.59999999999957 Td (    inherit Shape\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 453.99999999999955 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 444.3999999999995 Td (    override _.Area\(\) = Math.PI * radius * radius) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 434.7999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 425.1999999999995 Td (type Rectangle\(width: float, height: float\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 415.59999999999945 Td (    inherit Shape\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 405.99999999999943 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 396.3999999999994 Td (    override _.Area\(\) = width * height) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 386.7999999999994 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 377.19999999999936 Td ([<EntryPoint>]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 367.59999999999934 Td (let main _ =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 357.9999999999993 Td (    let shapes: Shape list =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 348.3999999999993 Td (        [ Circle\(3.0\) :> Shape) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 338.7999999999993 Td (          Rectangle\(4.0, 5.0\) :> Shape ]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 329.19999999999925 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 319.5999999999992 Td (    printfn "Areas through the Shape base type:") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 309.9999999999992 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 300.3999999999992 Td (    for shape in shapes do) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 290.79999999999916 Td (        printfn "%s area = %.2f" \(shape.GetType\(\).Name\) \(shape.Area\(\)\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 281.19999999999914 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 271.5999999999991 Td (    0) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 261.9999999999991 Td () Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Output below was captured by running the F# project.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 980 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 14                                      02 / 02) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Captured output) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (The output below is from a successful `dotnet run` of the OOP project.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN COMMAND) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 8.5 Tf 0.08 0.15 0.27 rg 55 650 Td (dotnet run --project ShapePolymorphism.fsproj) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 614 Td (ACTUAL CONSOLE OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 470 528 126 re f Q
+BT /F3 9 Tf 0.91 0.94 0.98 rg 55 566 Td (Areas through the Shape base type:) Tj ET
+BT /F3 9 Tf 0.91 0.94 0.98 rg 55 542 Td (Circle area = 28.27) Tj ET
+BT /F3 9 Tf 0.91 0.94 0.98 rg 55 518 Td (Rectangle area = 20.00) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Polymorphism dispatches Area\(\) through Shape references.) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000000413 00000 n 
+0000000483 00000 n 
+0000000558 00000 n 
+0000000626 00000 n 
+0000004706 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5736
+%%EOF

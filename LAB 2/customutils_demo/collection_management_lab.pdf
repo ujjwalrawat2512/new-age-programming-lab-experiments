@@ -1,0 +1,167 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 9 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 10 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 11 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+9 0 obj
+<< /Length 5374 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 2   /   EXPERIMENT 3                                      01 / 03) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Collection management in Go) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  collection_management.go  |  Part 1 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (GO SOURCE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 648 Td (package main) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 637.7 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 627.4000000000001 Td (import \() Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 617.1000000000001 Td (	"fmt") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 606.8000000000002 Td (	"sort") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 596.5000000000002 Td (\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 586.2000000000003 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 575.9000000000003 Td (func printMarks\(label string, marks map[string]int\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 565.6000000000004 Td (	subjects := make\([]string, 0, len\(marks\)\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 555.3000000000004 Td (	for subject := range marks {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 545.0000000000005 Td (		subjects = append\(subjects, subject\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 534.7000000000005 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 524.4000000000005 Td (	sort.Strings\(subjects\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 514.1000000000006 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 503.8000000000006 Td (	fmt.Printf\("%s: map[", label\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 493.50000000000057 Td (	for i, subject := range subjects {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 483.20000000000056 Td (		if i > 0 {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 472.90000000000055 Td (			fmt.Print\(" "\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 462.60000000000053 Td (		}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 452.3000000000005 Td (		fmt.Printf\("%s:%d", subject, marks[subject]\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 442.0000000000005 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 431.7000000000005 Td (	fmt.Println\("]"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 421.4000000000005 Td (}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 411.1000000000005 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 400.80000000000047 Td (func main\(\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 390.50000000000045 Td (	fmt.Println\("=== Array and slice ==="\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 380.20000000000044 Td (	studentArray := [3]string{"Asha", "Ben", "Cara"}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 369.90000000000043 Td (	fmt.Printf\("Fixed-size array: %v\\n", studentArray\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 359.6000000000004 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 349.3000000000004 Td (	students := studentArray[:]) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 339.0000000000004 Td (	fmt.Printf\("Initial slice: %v\\n", students\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 328.7000000000004 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 318.4000000000004 Td (	students = append\(students, "Dev"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 308.10000000000036 Td (	fmt.Printf\("After adding Dev: %v\\n", students\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 297.80000000000035 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 287.50000000000034 Td (	removeIndex := 1) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 277.20000000000033 Td (	if removeIndex >= 0 && removeIndex < len\(students\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 266.9000000000003 Td (		students = append\(students[:removeIndex], students[removeIndex+1:]...\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 256.6000000000003 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 246.3000000000003 Td (	fmt.Printf\("After removing index %d: %v\\n", removeIndex, students\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 236.00000000000028 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 225.70000000000027 Td (	updateIndex := 1) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 215.40000000000026 Td (	if updateIndex >= 0 && updateIndex < len\(students\) {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 205.10000000000025 Td (		students[updateIndex] = "Cora") Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 194.80000000000024 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 184.50000000000023 Td (	fmt.Printf\("After updating index %d: %v\\n", updateIndex, students\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 174.20000000000022 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 163.9000000000002 Td (	fmt.Println\("\\n=== Map ==="\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 153.6000000000002 Td (	marks := map[string]int{) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 143.30000000000018 Td (		"Math":    85,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 133.00000000000017 Td (		"Science": 92,) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 122.70000000000017 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 112.40000000000018 Td (	printMarks\("Initial map", marks\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 102.10000000000018 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 91.80000000000018 Td (	marks["English"] = 88) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Run from LAB 2: go run collection_management.go) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 1644 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 2   /   EXPERIMENT 3                                      02 / 03) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Collection management in Go) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  collection_management.go  |  Part 2 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (GO SOURCE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 648 Td (	printMarks\("After inserting English", marks\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 637.7 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 627.4000000000001 Td (	delete\(marks, "Science"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 617.1000000000001 Td (	printMarks\("After deleting Science", marks\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 606.8000000000002 Td () Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 596.5000000000002 Td (	mark, found := marks["Math"]) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 586.2000000000003 Td (	if found {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 575.9000000000003 Td (		fmt.Printf\("Lookup Math: %d\\n", mark\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 565.6000000000004 Td (	} else {) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 555.3000000000004 Td (		fmt.Println\("Math was not found"\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 545.0000000000005 Td (	}) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 534.7000000000005 Td (	printMarks\("Map after lookup", marks\)) Tj ET
+BT /F3 7.7 Tf 0.91 0.94 0.98 rg 54 524.4000000000005 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Run from LAB 2: go run collection_management.go) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 2153 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 2   /   EXPERIMENT 3                                      03 / 03) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Expected output) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (The map keys are sorted so the displayed state is consistent.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN FROM THE LAB 2 FOLDER) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go run collection_management.go) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 614 Td (EXPECTED CONSOLE OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 278 528 320 re f Q
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 574 Td (=== Array and slice ===) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 554 Td (Fixed-size array: [Asha Ben Cara]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 534 Td (Initial slice: [Asha Ben Cara]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 514 Td (After adding Dev: [Asha Ben Cara Dev]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 494 Td (After removing index 1: [Asha Cara Dev]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 474 Td (After updating index 1: [Asha Cora Dev]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 454 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 434 Td (=== Map ===) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 414 Td (Initial map: map[Math:85 Science:92]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 394 Td (After inserting English: map[English:88 Math:85 Science:92]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 374 Td (After deleting Science: map[English:88 Math:85]) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 354 Td (Lookup Math: 85) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 334 Td (Map after lookup: map[English:88 Math:85]) Tj ET
+BT /F2 10 Tf 0.08 0.15 0.27 rg 42 245 Td (Screenshot status) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 225 Td (A genuine terminal screenshot could not be captured: local application-control policy blocked) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 210 Td (launching the Go-generated executable. The output above is expected, not captured.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Source file: LAB 2\\collection_management.go) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000273 00000 n 
+0000000420 00000 n 
+0000000567 00000 n 
+0000000637 00000 n 
+0000000712 00000 n 
+0000000780 00000 n 
+0000006205 00000 n 
+0000007901 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+10106
+%%EOF

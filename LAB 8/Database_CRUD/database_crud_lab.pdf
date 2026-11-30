@@ -1,0 +1,263 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 10 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 11 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 12 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> /Contents 13 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+10 0 obj
+<< /Length 5941 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 15                                      01 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Relational and NoSQL CRUD) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (SQLite and MongoDB student examples  |  Source 1 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 646 Td (SQLite/SQLiteCrud.fsproj) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 636.4 Td (<Project Sdk="Microsoft.NET.Sdk">) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 626.8 Td (  <PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td (    <OutputType>Exe</OutputType>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td (    <TargetFramework>net11.0</TargetFramework>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 597.9999999999999 Td (  </PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td (  <ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td (    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td (    <Compile Include="Program.fs" />) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td (  </ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 549.9999999999998 Td (</Project>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 540.3999999999997 Td () Tj ET
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 530.7999999999997 Td (SQLite/Program.fs) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 521.1999999999997 Td (open Microsoft.Data.Sqlite) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 511.5999999999997 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 501.99999999999966 Td (let executeNonQuery \(connection: SqliteConnection\) \(sql: string\) \(parameters: \(string * obj\) list\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 492.39999999999964 Td (    use command = connection.CreateCommand\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 482.7999999999996 Td (    command.CommandText <- sql) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 473.1999999999996 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 463.59999999999957 Td (    for name, value in parameters do) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 453.99999999999955 Td (        command.Parameters.AddWithValue\(name, value\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 444.3999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 434.7999999999995 Td (    command.ExecuteNonQuery\(\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 425.1999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 415.59999999999945 Td (let printStudents label \(connection: SqliteConnection\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 405.99999999999943 Td (    printfn "%s" label) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 396.3999999999994 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 386.7999999999994 Td (    use command = connection.CreateCommand\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 377.19999999999936 Td (    command.CommandText <- "SELECT Id, Name, Age FROM Students ORDER BY Id;") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 367.59999999999934 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 357.9999999999993 Td (    use reader = command.ExecuteReader\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 348.3999999999993 Td (    let mutable hasRow = reader.Read\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 338.7999999999993 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 329.19999999999925 Td (    if not hasRow then) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 319.5999999999992 Td (        printfn "  \(no students\)") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 309.9999999999992 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 300.3999999999992 Td (    while hasRow do) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 290.79999999999916 Td (        printfn) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 281.19999999999914 Td (            "  Student: Id=%d, Name=%s, Age=%d") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 271.5999999999991 Td (            \(reader.GetInt32\(0\)\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 261.9999999999991 Td (            \(reader.GetString\(1\)\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 252.3999999999991 Td (            \(reader.GetInt32\(2\)\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 242.7999999999991 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 233.1999999999991 Td (        hasRow <- reader.Read\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 223.5999999999991 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 213.99999999999912 Td ([<EntryPoint>]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 204.39999999999912 Td (let main _ =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 194.79999999999913 Td (    use connection = new SqliteConnection\("Data Source=:memory:"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 185.19999999999914 Td (    connection.Open\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 175.59999999999914 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 165.99999999999915 Td (    use createTable = connection.CreateCommand\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 156.39999999999915 Td (    createTable.CommandText <-) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 146.79999999999916 Td (        "CREATE TABLE Students \(Id INTEGER PRIMARY KEY AUTOINCREMENT, Name TEXT NOT NULL, Age INTEGER NOT NULL\);") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 137.19999999999916 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 127.59999999999917 Td (    createTable.ExecuteNonQuery\(\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 117.99999999999918 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 108.39999999999918 Td (    executeNonQuery) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 98.79999999999919 Td (        connection) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (MongoDB requires a server; set MONGODB_URI or use localhost.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 5915 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 15                                      02 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Relational and NoSQL CRUD) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (SQLite and MongoDB student examples  |  Source 2 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 646 Td (        "INSERT INTO Students \(Name, Age\) VALUES \(@name, @age\);") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 636.4 Td (        [ \("@name", box "Asha"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 626.8 Td (          \("@age", box 20\) ]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td (    printStudents "After CREATE \(INSERT\):" connection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 597.9999999999999 Td (    printStudents "After READ:" connection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td (    executeNonQuery) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td (        connection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td (        "UPDATE Students SET Age = @age WHERE Id = @id;") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 549.9999999999998 Td (        [ \("@age", box 21\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 540.3999999999997 Td (          \("@id", box 1\) ]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 530.7999999999997 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 521.1999999999997 Td (    printStudents "After UPDATE:" connection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 511.5999999999997 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 501.99999999999966 Td (    executeNonQuery connection "DELETE FROM Students WHERE Id = @id;" [ \("@id", box 1\) ]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 492.39999999999964 Td (    printStudents "After DELETE:" connection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 482.7999999999996 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 473.1999999999996 Td (    0) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 463.59999999999957 Td () Tj ET
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 453.99999999999955 Td (MongoDB/MongoCrud.fsproj) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 444.3999999999995 Td (<Project Sdk="Microsoft.NET.Sdk">) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 434.7999999999995 Td (  <PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 425.1999999999995 Td (    <OutputType>Exe</OutputType>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 415.59999999999945 Td (    <TargetFramework>net11.0</TargetFramework>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 405.99999999999943 Td (  </PropertyGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 396.3999999999994 Td (  <ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 386.7999999999994 Td (    <PackageReference Include="MongoDB.Driver" Version="3.14.1" />) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 377.19999999999936 Td (    <Compile Include="Program.fs" />) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 367.59999999999934 Td (  </ItemGroup>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 357.9999999999993 Td (</Project>) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 348.3999999999993 Td () Tj ET
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 338.7999999999993 Td (MongoDB/Program.fs) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 329.19999999999925 Td (open System) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 319.5999999999992 Td (open MongoDB.Bson) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 309.9999999999992 Td (open MongoDB.Driver) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 300.3999999999992 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 290.79999999999916 Td (let printStudents label \(collection: IMongoCollection<BsonDocument>\) =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 281.19999999999914 Td (    printfn "%s" label) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 271.5999999999991 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 261.9999999999991 Td (    let students = collection.Find\(FilterDefinition<BsonDocument>.Empty\).ToList\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 252.3999999999991 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 242.7999999999991 Td (    if students.Count = 0 then) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 233.1999999999991 Td (        printfn "  \(no students\)") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 223.5999999999991 Td (    else) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 213.99999999999912 Td (        for student in students do) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 204.39999999999912 Td (            printfn) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 194.79999999999913 Td (                "  Student: Name=%s, Age=%d") Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 185.19999999999914 Td (                \(student.GetValue\("name"\).AsString\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 175.59999999999914 Td (                \(student.GetValue\("age"\).AsInt32\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 165.99999999999915 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 156.39999999999915 Td ([<EntryPoint>]) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 146.79999999999916 Td (let main _ =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 137.19999999999916 Td (    let configuredUri = Environment.GetEnvironmentVariable\("MONGODB_URI"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 127.59999999999917 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 117.99999999999918 Td (    let connectionString =) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 108.39999999999918 Td (        if String.IsNullOrWhiteSpace\(configuredUri\) then) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 98.79999999999919 Td (            "mongodb://localhost:27017") Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (MongoDB requires a server; set MONGODB_URI or use localhost.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 3726 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 15                                      03 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Relational and NoSQL CRUD) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (SQLite and MongoDB student examples  |  Source 3 of 3) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 646 Td (        else) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 636.4 Td (            configuredUri) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 626.8 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td (    try) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td (        use client = new MongoClient\(connectionString\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 597.9999999999999 Td (        let database = client.GetDatabase\("lab8_crud_demo"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td (        let collectionName = "students_" + Guid.NewGuid\(\).ToString\("N"\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td (        let collection = database.GetCollection<BsonDocument>\(collectionName\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td (        let student = BsonDocument\(\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 549.9999999999998 Td (        student.Add\("_id", BsonObjectId\(ObjectId.GenerateNewId\(\)\)\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 540.3999999999997 Td (        student.Add\("name", BsonString\("Asha"\)\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 530.7999999999997 Td (        student.Add\("age", BsonInt32\(20\)\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 521.1999999999997 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 511.5999999999997 Td (        collection.InsertOne\(student\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 501.99999999999966 Td (        printStudents "After CREATE \(INSERT\):" collection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 492.39999999999964 Td (        printStudents "After READ:" collection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 482.7999999999996 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 473.1999999999996 Td (        let update = Builders<BsonDocument>.Update.Set\("age", BsonInt32\(21\)\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 463.59999999999957 Td (        collection.UpdateOne\(FilterDefinition<BsonDocument>.Empty, update\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 453.99999999999955 Td (        printStudents "After UPDATE:" collection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 444.3999999999995 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 434.7999999999995 Td (        collection.DeleteOne\(FilterDefinition<BsonDocument>.Empty\) |> ignore) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 425.1999999999995 Td (        printStudents "After DELETE:" collection) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 415.59999999999945 Td () Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 405.99999999999943 Td (        database.DropCollection\(collectionName\)) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 396.3999999999994 Td (        0) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 386.7999999999994 Td (    with :? MongoException as error ->) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 377.19999999999936 Td (        eprintfn "MongoDB CRUD failed: %s" error.Message) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 367.59999999999934 Td (        1) Tj ET
+BT /F3 7.2 Tf 0.91 0.94 0.98 rg 54 357.9999999999993 Td () Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (MongoDB requires a server; set MONGODB_URI or use localhost.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Length 2014 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 8   /   EXPERIMENT 15                                      04 / 04) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (CRUD example results) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (SQLite output was captured; MongoDB output is expected because no local server is installed.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (SQLITE - ACTUAL OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 500 528 168 re f Q
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 646 Td (After CREATE \(INSERT\):) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 629 Td (  Student: Id=1, Name=Asha, Age=20) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 612 Td (After READ:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 595 Td (  Student: Id=1, Name=Asha, Age=20) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 578 Td (After UPDATE:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 561 Td (  Student: Id=1, Name=Asha, Age=21) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 544 Td (After DELETE:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 527 Td (  \(no students\)) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 477 Td (MONGODB - EXPECTED OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 258 528 206 re f Q
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 442 Td (After CREATE \(INSERT\):) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 425 Td (  Student: Name=Asha, Age=20) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 408 Td (After READ:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 391 Td (  Student: Name=Asha, Age=20) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 374 Td (After UPDATE:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 357 Td (  Student: Name=Asha, Age=21) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 340 Td (After DELETE:) Tj ET
+BT /F3 8.1 Tf 0.91 0.94 0.98 rg 55 323 Td (  \(no students\)) Tj ET
+BT /F1 8.1 Tf 0.36 0.41 0.48 rg 42 226 Td (MongoDB is not available locally; run it with MONGODB_URI set to your server URI.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (SQLite uses an in-memory database; Mongo uses a unique, temporary collection.) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000280 00000 n 
+0000000427 00000 n 
+0000000574 00000 n 
+0000000721 00000 n 
+0000000791 00000 n 
+0000000866 00000 n 
+0000000934 00000 n 
+0000006927 00000 n 
+0000012894 00000 n 
+0000016672 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+18738
+%%EOF
