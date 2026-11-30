@@ -1,0 +1,109 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+8 0 obj
+<< /Length 2956 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 5                                      01 / 2) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Pointer manipulation in Go) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Referencing, dereferencing, pointer parameters, and struct allocation with new\(\).) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 250 528 420 re f Q
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 646 Td (package main) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 634 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 622 Td (import "fmt") Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 610 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 598 Td (type Student struct {) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 586 Td (	Name string) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 574 Td (	Age  int) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 562 Td (}) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 550 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 538 Td (func updateValue\(value *int, newValue int\) {) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 526 Td (	*value = newValue) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 514 Td (}) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 502 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 490 Td (func main\(\) {) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 478 Td (	value := 10) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 466 Td (	fmt.Println\("Initial value:", value\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 454 Td (	fmt.Printf\("Address of value: %p\\n", &value\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 442 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 430 Td (	valuePointer := &value) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 418 Td (	fmt.Println\("Value through pointer:", *valuePointer\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 406 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 394 Td (	fmt.Println\("Before function call:", value\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 382 Td (	updateValue\(&value, 25\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 370 Td (	fmt.Println\("After function call:", value\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 358 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 346 Td (	student := new\(Student\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 334 Td (	student.Name = "Asha") Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 322 Td (	student.Age = 20) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 310 Td (	fmt.Printf\("Struct allocated with new\(\): Name=%s, Age=%d\\n", student.Name, student.Age\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 298 Td () Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 286 Td (	student.Age = 21) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 274 Td (	fmt.Printf\("After modifying through pointer: Name=%s, Age=%d\\n", student.Name, student.Age\)) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 262 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Run from LAB 3: go run pointer_manipulation.go) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 1662 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 3   /   EXPERIMENT 5                                      02 / 2) Tj ET
+BT /F2 19 Tf 0.08 0.15 0.27 rg 42 724 Td (Expected output) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (The address varies by run; the remaining values follow the example inputs in main\(\).) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN COMMAND) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go run pointer_manipulation.go) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 614 Td (EXPECTED CONSOLE OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 398 528 198 re f Q
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 566 Td (Initial value: 10) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 544 Td (Address of value: <runtime address varies>) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 522 Td (Value through pointer: 10) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 500 Td (Before function call: 10) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 478 Td (After function call: 25) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 456 Td (Struct allocated with new\(\): Name=Asha, Age=20) Tj ET
+BT /F3 8.5 Tf 0.91 0.94 0.98 rg 55 434 Td (After modifying through pointer: Name=Asha, Age=21) Tj ET
+BT /F2 10 Tf 0.08 0.15 0.27 rg 42 350 Td (Execution note) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 330 Td (This is expected output, not a captured run. Local application control has blocked) Tj ET
+BT /F1 8.5 Tf 0.36 0.41 0.48 rg 42 315 Td (Go-generated executables in this workspace. The pointer address is nondeterministic.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Source file: LAB 3\\pointer_manipulation.go) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000000413 00000 n 
+0000000483 00000 n 
+0000000558 00000 n 
+0000000626 00000 n 
+0000003633 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5346
+%%EOF

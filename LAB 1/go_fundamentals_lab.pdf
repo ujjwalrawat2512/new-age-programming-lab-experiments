@@ -1,0 +1,108 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+8 0 obj
+<< /Length 2610 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (GO FUNDAMENTALS   /   LAB 01                                      01 / 2) Tj ET
+BT /F2 20 Tf 0.08 0.15 0.27 rg 42 724 Td (Go setup + language fundamentals) Tj ET
+BT /F1 9.5 Tf 0.36 0.41 0.48 rg 42 703 Td (Installation check and hardcoded integer + floating-point calculator) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE CODE) Tj ET
+q 0.08 0.15 0.27 rg 42 270 528 400 re f Q
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 648 Td (package main) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 633 Td () Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 618 Td (import \() Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 603 Td (	"fmt") Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 588 Td (	"runtime") Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 573 Td (\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 558 Td () Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 543 Td (func main\(\) {) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 528 Td (	fmt.Printf\("Go installation verified: %s \(%s/%s\)\\n", runtime.Version\(\), runtime.GOOS, runtime.GOARCH\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 513 Td (	fmt.Println\("First program: Hello, Go!"\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 498 Td () Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 483 Td (	intA, intB := 24, 6) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 468 Td (	floatA, floatB := 7.5, 2.5) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 453 Td () Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 438 Td (	fmt.Printf\("\\nInteger values: %d and %d\\n", intA, intB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 423 Td (	fmt.Printf\("  Addition:       %d\\n", intA+intB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 408 Td (	fmt.Printf\("  Subtraction:    %d\\n", intA-intB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 393 Td (	fmt.Printf\("  Multiplication: %d\\n", intA*intB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 378 Td () Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 363 Td (	fmt.Printf\("\\nFloating-point values: %.2f and %.2f\\n", floatA, floatB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 348 Td (	fmt.Printf\("  Addition:       %.2f\\n", floatA+floatB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 333 Td (	fmt.Printf\("  Subtraction:    %.2f\\n", floatA-floatB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 318 Td (	fmt.Printf\("  Multiplication: %.2f\\n", floatA*floatB\)) Tj ET
+BT /F3 8.2 Tf 0.91 0.94 0.98 rg 56 303 Td (}) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 46 Td (Run from the folder containing this file: go run .\\go_fundamentals_calculator.go) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 30 Td (Go setup + language fundamentals) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 2058 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (GO FUNDAMENTALS   /   LAB 01                                      02 / 2) Tj ET
+BT /F2 20 Tf 0.08 0.15 0.27 rg 42 724 Td (Run it and inspect the output) Tj ET
+BT /F1 9.5 Tf 0.36 0.41 0.48 rg 42 703 Td (The version and calculator results below are from an actual run on Windows/amd64.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (COMMANDS) Tj ET
+q 0.94 0.96 0.98 rg 42 621 528 48 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go version) Tj ET
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 632 Td (> go run .\\go_fundamentals_calculator.go) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 603 Td (ACTUAL OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 224 528 360 re f Q
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 557 Td (go version go1.27.4 windows/amd64) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 537 Td (Go installation verified: go1.27.4 \(windows/amd64\)) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 517 Td (First program: Hello, Go!) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 497 Td () Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 477 Td (Integer values: 24 and 6) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 457 Td (  Addition:       30) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 437 Td (  Subtraction:    18) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 417 Td (  Multiplication: 144) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 397 Td () Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 377 Td (Floating-point values: 7.50 and 2.50) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 357 Td (  Addition:       10.00) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 337 Td (  Subtraction:    5.00) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 56 317 Td (  Multiplication: 18.75) Tj ET
+BT /F2 10 Tf 0.08 0.15 0.27 rg 42 190 Td (Expected outcome) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 172 Td (Go is available; integer and floating-point addition, subtraction, and multiplication work.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 46 Td (Source: go_fundamentals_calculator.go) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 30 Td (Go setup + language fundamentals) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000000413 00000 n 
+0000000483 00000 n 
+0000000558 00000 n 
+0000000626 00000 n 
+0000003287 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5396
+%%EOF

@@ -1,0 +1,162 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 9 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 10 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >> /Contents 11 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+9 0 obj
+<< /Length 5428 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 4   /   EXPERIMENT 6                                      01 / 03) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Concurrent tasks with goroutines) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  Part 1 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE FILES) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 646 Td (go.mod) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 636.4 Td (module example.com/lab4/concurrenttasks) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 626.8 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td (go 1.20) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td () Tj ET
+BT /F2 7.8 Tf 0.60 0.78 1.00 rg 54 597.9999999999999 Td (main.go) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td (package main) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td (import \() Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td (	"fmt") Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 549.9999999999998 Td (	"sync") Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 540.3999999999997 Td (	"time") Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 530.7999999999997 Td (\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 521.1999999999997 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 511.5999999999997 Td (type task struct {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 501.99999999999966 Td (	name string) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 492.39999999999964 Td (	work func\(\) int) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 482.7999999999996 Td (}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 473.1999999999996 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 463.59999999999957 Td (type taskResult struct {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 453.99999999999955 Td (	name  string) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 444.3999999999995 Td (	value int) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 434.7999999999995 Td (}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 425.1999999999995 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 415.59999999999945 Td (func fibonacci\(n int\) int {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 405.99999999999943 Td (	previous, current := 0, 1) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 396.3999999999994 Td (	for i := 0; i < n; i++ {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 386.7999999999994 Td (		previous, current = current, previous+current) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 377.19999999999936 Td (	}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 367.59999999999934 Td (	return previous) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 357.9999999999993 Td (}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 348.3999999999993 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 338.7999999999993 Td (func runTask\(job task, results chan<- taskResult, waitGroup *sync.WaitGroup\) {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 329.19999999999925 Td (	defer waitGroup.Done\(\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 319.5999999999992 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 309.9999999999992 Td (	fmt.Printf\("[%s] started\\n", job.name\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 300.3999999999992 Td (	// Briefly simulate work so concurrent starts are visible before completion.) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 290.79999999999916 Td (	time.Sleep\(20 * time.Millisecond\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 281.19999999999914 Td (	value := job.work\(\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 271.5999999999991 Td (	fmt.Printf\("[%s] completed\\n", job.name\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 261.9999999999991 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 252.3999999999991 Td (	results <- taskResult{name: job.name, value: value}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 242.7999999999991 Td (}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 233.1999999999991 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 223.5999999999991 Td (func main\(\) {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 213.99999999999912 Td (	tasks := []task{) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 204.39999999999912 Td (		{name: "Square\(7\)", work: func\(\) int { return 7 * 7 }},) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 194.79999999999913 Td (		{name: "Cube\(4\)", work: func\(\) int { return 4 * 4 * 4 }},) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 185.19999999999914 Td (		{name: "Fibonacci\(10\)", work: func\(\) int { return fibonacci\(10\) }},) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 175.59999999999914 Td (	}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 165.99999999999915 Td (	results := make\(chan taskResult, len\(tasks\)\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 156.39999999999915 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 146.79999999999916 Td (	var waitGroup sync.WaitGroup) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 137.19999999999916 Td (	for _, job := range tasks {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 127.59999999999917 Td (		waitGroup.Add\(1\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 117.99999999999918 Td (		go runTask\(job, results, &waitGroup\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 108.39999999999918 Td (	}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 98.79999999999919 Td () Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Channel results are printed in main; three goroutines report start and completion.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 1314 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 4   /   EXPERIMENT 6                                      02 / 03) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Concurrent tasks with goroutines) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Source code  |  Part 2 of 2) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 684 Td (SOURCE FILES) Tj ET
+q 0.08 0.15 0.27 rg 42 68 528 600 re f Q
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 646 Td (	go func\(\) {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 636.4 Td (		waitGroup.Wait\(\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 626.8 Td (		close\(results\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 617.1999999999999 Td (	}\(\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 607.5999999999999 Td () Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 597.9999999999999 Td (	for result := range results {) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 588.3999999999999 Td (		fmt.Printf\("Result: %s = %d\\n", result.name, result.value\)) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 578.7999999999998 Td (	}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 569.1999999999998 Td (}) Tj ET
+BT /F3 7.3 Tf 0.91 0.94 0.98 rg 54 559.5999999999998 Td () Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Channel results are printed in main; three goroutines report start and completion.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 1648 >>
+stream
+q 0.10 0.38 0.72 rg 42 754 528 2 re f Q
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 765 Td (LAB 4   /   EXPERIMENT 6                                      03 / 03) Tj ET
+BT /F2 18 Tf 0.08 0.15 0.27 rg 42 724 Td (Possible output) Tj ET
+BT /F1 9 Tf 0.36 0.41 0.48 rg 42 703 Td (Each goroutine sends its computed value through a channel; output order can vary.) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 681 Td (RUN COMMAND) Tj ET
+q 0.94 0.96 0.98 rg 42 638 528 32 re f Q
+BT /F3 9 Tf 0.08 0.15 0.27 rg 55 650 Td (> go run .) Tj ET
+BT /F2 8 Tf 0.10 0.38 0.72 rg 42 614 Td (EXPECTED CONSOLE OUTPUT) Tj ET
+q 0.08 0.15 0.27 rg 42 350 528 246 re f Q
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 565 Td ([Square\(7\)] started) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 545 Td ([Cube\(4\)] started) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 525 Td ([Fibonacci\(10\)] started) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 505 Td ([Square\(7\)] completed) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 485 Td (Result: Square\(7\) = 49) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 465 Td ([Cube\(4\)] completed) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 445 Td (Result: Cube\(4\) = 64) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 425 Td ([Fibonacci\(10\)] completed) Tj ET
+BT /F3 8.4 Tf 0.91 0.94 0.98 rg 55 405 Td (Result: Fibonacci\(10\) = 55) Tj ET
+BT /F2 10 Tf 0.08 0.15 0.27 rg 42 315 Td (Execution note) Tj ET
+BT /F1 8.3 Tf 0.36 0.41 0.48 rg 42 295 Td (Expected example only; scheduling changes the order. Local policy blocked running Go-generated executables.) Tj ET
+BT /F1 8 Tf 0.36 0.41 0.48 rg 42 43 Td (Channel results are printed in main; three goroutines report start and completion.) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000273 00000 n 
+0000000420 00000 n 
+0000000567 00000 n 
+0000000637 00000 n 
+0000000712 00000 n 
+0000000780 00000 n 
+0000006259 00000 n 
+0000007625 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+9325
+%%EOF
